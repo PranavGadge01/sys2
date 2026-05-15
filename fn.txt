@@ -1,0 +1,9 @@
+cpu_scheduling.c
+deadlock.c
+disk_scheduling.c
+ipc_classical.c
+libraries.c
+memory_translation.c
+multithreading.c
+shared_memory.c
+system_calls.c
